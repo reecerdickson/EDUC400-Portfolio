@@ -6,7 +6,7 @@ Special Thanks:
 
 Matthew Sass – Guidance on basic HTML, JavaScript, and CSS. As well as assisting with technical hurdles throughout the project
 
-“jasondyoungberg” - GitHub author of source code, replicated and modified with authorization under MIT licensing
+“jasondyoungberg” - GitHub author of source code for interactive site, replicated and modified with authorization under MIT licensing 
 
 Image Credits:
 
